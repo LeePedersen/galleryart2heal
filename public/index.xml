@@ -15,9 +15,9 @@
       <link>http://localhost:1313/artist1/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@hoshdodii.com (Art2Heal)</author>
       <guid>http://localhost:1313/artist1/</guid>
-        <media:content url="http://localhost:1313/artist1/lilyPainting_hu_734a4e58fac1c5e5.jpeg" type="image/jpeg"/>
+        <media:content url="http://localhost:1313/artist1/lilyPainting_hu_de3f6f0c806820fb.jpeg" type="image/jpeg"/>
         <description>
-          &lt;img src=&quot;http://localhost:1313/artist1/lilyPainting_hu_734a4e58fac1c5e5.jpeg&quot; /&gt;
+          &lt;img src=&quot;http://localhost:1313/artist1/lilyPainting_hu_de3f6f0c806820fb.jpeg&quot; /&gt;
           &lt;p&gt;This is a description or maybe a bio from artist one&lt;/p&gt;
         </description></item>
     <item>
@@ -25,9 +25,9 @@
       <link>http://localhost:1313/artist2/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>contact@hoshdodii.com (Art2Heal)</author>
       <guid>http://localhost:1313/artist2/</guid>
-        <media:content url="http://localhost:1313/artist2/lilyPainting_hu_734a4e58fac1c5e5.jpeg" type="image/jpeg"/>
+        <media:content url="http://localhost:1313/artist2/lilyPainting_hu_de3f6f0c806820fb.jpeg" type="image/jpeg"/>
         <description>
-          &lt;img src=&quot;http://localhost:1313/artist2/lilyPainting_hu_734a4e58fac1c5e5.jpeg&quot; /&gt;
+          &lt;img src=&quot;http://localhost:1313/artist2/lilyPainting_hu_de3f6f0c806820fb.jpeg&quot; /&gt;
           &lt;p&gt;This is a description of artist two and why they want their art here.&lt;/p&gt;
         </description></item>
     <item>
